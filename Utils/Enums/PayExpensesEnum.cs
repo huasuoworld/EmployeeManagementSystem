@@ -1,0 +1,3 @@
+namespace EmployeeManagentSystem.Utils.enums
+{
+}

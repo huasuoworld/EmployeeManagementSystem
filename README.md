@@ -1,2 +1,3 @@
 # EmployeeManagementSystem
-The task is to develop a prototype program to manage employee information efficiently
+dotnet test tests/EmployeeManagementSystem.Tests.csproj --logger "console;verbosity=detailed"
+dotnet run --project demos/EmployeeManagementSystem.OopDemo/EmployeeManagementSystem.OopDemo.csproj
